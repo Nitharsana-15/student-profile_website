@@ -1,0 +1,47 @@
+.profile{
+    display: flex;
+            justify-content: space-between;
+            margin: 40px;
+            background-color: #ffffff;  /* Main card background */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+titl{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px;
+    background-color: rgb(216, 74, 74);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(109, 30, 30, 0.1);
+}
+.photo{
+    width:160px;
+    height:200;
+    margin-right:30px;
+    margin-left: auto;
+    margin-top: auto;
+    border:2px solid black;
+    
+}
+
+.tables{
+    table{
+        border-collapse: collapse;
+    }
+    border-collapse: collapse;
+    margin-left:500px;
+    text-align: center;
+    font-size:large;
+    th, td{
+      padding: 5px;
+    }
+    th{
+        background-color: rgb(216, 205, 205);
+    }
+}
+.details a{
+    text-decoration: none;
+}
+
